@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>
+if (location.hostname === "signal-drifts.github.io") {
+  const params = new URLSearchParams(location.search);
+  const app = params.get("app");
+  const path = "fraud-detection";
+  const target = new URL("https://projects.aisignaldrift.com/");
+  target.pathname = "/" + (typeof path === "string" ? path : "kiln") + "/";
+  target.search = params.toString();
+  target.hash = location.hash;
+  location.replace(target.href);
+}
+</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Credit Card Fraud Detection | ML Model Comparison</title>

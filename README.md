@@ -2,7 +2,7 @@
 
 A comparative analysis of **Traditional ML**, **Ensemble methods**, and **Deep Learning** for credit card fraud detection on highly imbalanced financial data.
 
-**Live Site:** https://hgus107.github.io/fraud-detection-ml/
+**Live Site:** https://projects.aisignaldrift.com/fraud-detection/
 
 ## Models Evaluated
 - Logistic Regression (Traditional ML)
